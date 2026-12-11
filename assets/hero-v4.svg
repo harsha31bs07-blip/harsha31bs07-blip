@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="380" viewBox="0 0 860 380" role="img" aria-labelledby="t">
-  <title id="t">Harsha B S. Solo builder: 48-hour ideas, shipped properly. CSE (AI and ML) at MSRIT, Bengaluru. 1st place, Heapify x NitroStack MCP Hackathon. Top 100, promptwaves 2026. Shipped: Dep Bouncer, FinZeta, samaya, EchoFlow, Rebook, Salyut. Now learning offensive security.</title>
+  <title id="t">Harsha B S. CSE (AI and ML) at MSRIT, Bengaluru. 1st place, Heapify x NitroStack MCP Hackathon. Top 100, promptwaves 2026. Shipped: Dep Bouncer, FinZeta, samaya, EchoFlow, Rebook, Salyut. Now learning offensive security.</title>
   <defs><pattern id="d" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#f3ece2" stroke-opacity=".035"/></pattern></defs>
   <style>
     text { font-family: 'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace; white-space: pre; }
@@ -15,9 +15,9 @@
 
   <text class="r" x="48" y="66" fill="#7d7369" style="font-size:13px;animation-delay:.05s">~/harsha <tspan fill="#f5a524">⎇ main</tspan>  v2026.12</text>
   <text class="r" x="46" y="140" fill="#f3ece2" style="font-size:54px;font-weight:800;letter-spacing:-2px;animation-delay:.15s">Harsha B S<tspan fill="#f5a524">_</tspan></text>
-  <text class="r" x="48" y="190" fill="#f3ece2" style="font-size:19px;font-weight:700;animation-delay:.3s">Solo builder.</text>
-  <text class="r" x="48" y="220" fill="#b5aa9c" style="font-size:19px;animation-delay:.4s">48-hour ideas, <tspan fill="#f5a524" font-weight="700">shipped properly.</tspan></text>
-  <text class="r" x="48" y="262" fill="#7d7369" style="font-size:13px;animation-delay:.55s">cse (ai &amp; ml) @ msrit · bengaluru, in</text>
+  <text class="r" x="48" y="190" fill="#f3ece2" style="font-size:19px;font-weight:700;animation-delay:.3s">CSE (AI &amp; ML) @ MSRIT</text>
+  <text class="r" x="48" y="220" fill="#b5aa9c" style="font-size:17px;animation-delay:.4s">Dev tools, solvers and AI agents.</text>
+  <text class="r" x="48" y="262" fill="#7d7369" style="font-size:13px;animation-delay:.55s">bengaluru, in · focus: security</text>
   <g class="r" style="animation-delay:0.7s"><rect x="48" y="295" width="81" height="23" rx="3" fill="#f5a524"/><text x="56" y="312" fill="#12100e" style="font-size:12px;font-weight:800;letter-spacing:.3px">1ST PLACE</text></g>
   <text class="r" x="139" y="312" fill="#b5aa9c" style="font-size:13px;animation-delay:.7s">heapify × nitrostack mcp</text>
   <g class="r" style="animation-delay:0.8s"><rect x="48" y="325" width="66" height="23" rx="3" fill="#8fbf88"/><text x="56" y="342" fill="#12100e" style="font-size:12px;font-weight:800;letter-spacing:.3px">TOP 100</text></g>
@@ -37,7 +37,7 @@
   <text class="r" x="512" y="204" fill="#f3ece2" style="font-size:13px;animation-delay:1.4s"><tspan fill="#f5a524">$</tspan> cat now.txt</text>
   <text class="r" x="512" y="230" fill="#f3ece2" style="font-size:13px;animation-delay:1.55s"><tspan fill="#b5aa9c">learning offensive security</tspan></text>
   <text class="r" x="512" y="256" fill="#f3ece2" style="font-size:13px;animation-delay:1.85s"><tspan fill="#f5a524">$</tspan> git status</text>
-  <text class="r" x="512" y="282" fill="#f3ece2" style="font-size:13px;animation-delay:2.0s"><tspan fill="#8fbf88">on branch main · always shipping</tspan></text>
+  <text class="r" x="512" y="282" fill="#f3ece2" style="font-size:13px;animation-delay:2.0s"><tspan fill="#8fbf88">nothing to commit, working tree clean</tspan></text>
   <g class="r" style="animation-delay:2.2s">
     <text x="512" y="308" style="font-size:13px" fill="#f5a524">$</text>
     <rect class="cur" x="526" y="297" width="8" height="14" fill="#f5a524"/>

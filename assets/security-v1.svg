@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="320" viewBox="0 0 860 320" role="img" aria-labelledby="t">
+  <title id="t">Security: Google Cybersecurity Professional Certificate. TryHackMe offensive track, preparing for CompTIA Security+. CTF write-ups: Blue, Bounty Hacker, Brute It, Bolt, Overpass, Simple CTF, Takeover. Toolkit: nmap, Burp Suite, Metasploit, Ghidra, Linux.</title>
+  <defs><pattern id="d" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#f3ece2" stroke-opacity=".035"/></pattern></defs>
+  <style>
+    text { font-family: 'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace; white-space: pre; }
+    .r { opacity: 0; animation: up .5s steps(4) forwards; }
+    .cur { animation: blink 1s steps(1) infinite; }
+    @keyframes up { to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .r { animation: none; opacity: 1; } .cur { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="858" height="318" rx="8" fill="#12100e" stroke="#3a322b" stroke-width="1.5"/>
+  <rect x="1" y="1" width="858" height="318" rx="8" fill="url(#d)"/>
+  <rect x="1" y="1" width="6" height="318" fill="#e07a5f"/>
+  <g class="r" style="animation-delay:0.05s"><rect x="48" y="35" width="74" height="23" rx="3" fill="#e07a5f"/><text x="56" y="52" fill="#12100e" style="font-size:12px;font-weight:800;letter-spacing:.3px">SECURITY</text></g>
+  <text class="r" x="132" y="52" fill="#7d7369" style="font-size:13px;animation-delay:.05s">path: offensive security</text>
+  <text class="r" x="48" y="98" fill="#f3ece2" style="font-size:20px;font-weight:700;animation-delay:.1s">Google Cybersecurity Professional Certificate</text>
+  <text class="r" x="48" y="130" fill="#b5aa9c" style="font-size:17px;animation-delay:.15s"><tspan fill="#e07a5f">&gt;</tspan> TryHackMe offensive track · preparing for CompTIA Security+</text>
+  <text class="r" x="48" y="172" fill="#7d7369" style="font-size:13px;animation-delay:.2s">ctf write-ups</text>
+<g class="r" style="animation-delay:0.3s"><rect x="48" y="185" width="54" height="29" rx="4" fill="none" stroke="#e07a5f" stroke-opacity=".6"/><text x="58" y="206" fill="#f3ece2" style="font-size:14px">Blue</text></g>
+<g class="r" style="animation-delay:0.3s"><rect x="112" y="185" width="129" height="29" rx="4" fill="none" stroke="#e07a5f" stroke-opacity=".6"/><text x="122" y="206" fill="#f3ece2" style="font-size:14px">Bounty Hacker</text></g>
+<g class="r" style="animation-delay:0.3s"><rect x="251" y="185" width="87" height="29" rx="4" fill="none" stroke="#e07a5f" stroke-opacity=".6"/><text x="261" y="206" fill="#f3ece2" style="font-size:14px">Brute It</text></g>
+<g class="r" style="animation-delay:0.3s"><rect x="348" y="185" width="54" height="29" rx="4" fill="none" stroke="#e07a5f" stroke-opacity=".6"/><text x="358" y="206" fill="#f3ece2" style="font-size:14px">Bolt</text></g>
+<g class="r" style="animation-delay:0.3s"><rect x="412" y="185" width="87" height="29" rx="4" fill="none" stroke="#e07a5f" stroke-opacity=".6"/><text x="422" y="206" fill="#f3ece2" style="font-size:14px">Overpass</text></g>
+<g class="r" style="animation-delay:0.3s"><rect x="509" y="185" width="104" height="29" rx="4" fill="none" stroke="#e07a5f" stroke-opacity=".6"/><text x="519" y="206" fill="#f3ece2" style="font-size:14px">Simple CTF</text></g>
+<g class="r" style="animation-delay:0.3s"><rect x="623" y="185" width="87" height="29" rx="4" fill="none" stroke="#e07a5f" stroke-opacity=".6"/><text x="633" y="206" fill="#f3ece2" style="font-size:14px">Takeover</text></g>
+  <text class="r" x="48" y="252" fill="#7d7369" style="font-size:13px;animation-delay:.35s">toolkit</text>
+<g class="r" style="animation-delay:0.4s"><rect x="48" y="265" width="54" height="29" rx="4" fill="none" stroke="#8fbf88" stroke-opacity=".6"/><text x="58" y="286" fill="#f3ece2" style="font-size:14px">nmap</text></g>
+<g class="r" style="animation-delay:0.4s"><rect x="112" y="265" width="104" height="29" rx="4" fill="none" stroke="#8fbf88" stroke-opacity=".6"/><text x="122" y="286" fill="#f3ece2" style="font-size:14px">burp suite</text></g>
+<g class="r" style="animation-delay:0.4s"><rect x="226" y="265" width="104" height="29" rx="4" fill="none" stroke="#8fbf88" stroke-opacity=".6"/><text x="236" y="286" fill="#f3ece2" style="font-size:14px">metasploit</text></g>
+<g class="r" style="animation-delay:0.4s"><rect x="340" y="265" width="70" height="29" rx="4" fill="none" stroke="#8fbf88" stroke-opacity=".6"/><text x="350" y="286" fill="#f3ece2" style="font-size:14px">ghidra</text></g>
+<g class="r" style="animation-delay:0.4s"><rect x="420" y="265" width="62" height="29" rx="4" fill="none" stroke="#8fbf88" stroke-opacity=".6"/><text x="430" y="286" fill="#f3ece2" style="font-size:14px">linux</text></g>
+  <text class="r" x="812" y="286" fill="#7d7369" style="font-size:12px;text-anchor:end;animation-delay:.45s">[read the write-ups →]</text>
+</svg>
