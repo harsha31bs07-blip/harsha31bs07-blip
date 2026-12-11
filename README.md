@@ -7,6 +7,7 @@
   <a href="https://github.com/harsha31bs07-blip/FinZeta"><img src="https://img.shields.io/badge/Top_100-promptwaves_2026-8fbf88?style=for-the-badge&labelColor=14110f" alt="Top 100: promptwaves 2026"></a>
   <br>
   <a href="mailto:harsha31bs07@gmail.com"><img src="https://img.shields.io/badge/email-harsha31bs07%40gmail.com-e07a5f?style=flat-square&labelColor=14110f" alt="Email harsha31bs07@gmail.com"></a>
+  <a href="https://www.linkedin.com/in/harsha-b-s-1a515938b/"><img src="https://img.shields.io/badge/linkedin-harsha--b--s-8fbf88?style=flat-square&labelColor=14110f" alt="LinkedIn: Harsha B S"></a>
   <a href="https://youtu.be/w9Ax5KPUGD8"><img src="https://img.shields.io/badge/demo-Dep_Bouncer_video-c9a77a?style=flat-square&labelColor=14110f" alt="Dep Bouncer demo video"></a>
 </p>
 
