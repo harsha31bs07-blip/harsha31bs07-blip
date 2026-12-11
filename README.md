@@ -1,6 +1,6 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/terminal-compact.svg">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/harsha31bs07-blip/harsha31bs07-blip/main/assets/terminal-compact.svg">
     <img src="assets/terminal.svg" width="100%" alt="Terminal running neofetch for harsha@bengaluru: CSE (AI and ML) student in Bengaluru. Builds MCP servers, solvers, agents and games in Python, TypeScript, C++ and Kotlin. 1st place at the Heapify x NitroStack MCP Hackathon; Top 100 at promptwaves 2026 (Round 1 rank 15 of 302). Focus: security, working toward penetration testing.">
   </picture>
 </p>
