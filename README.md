@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Harsha B S. I build software. Then I try to break it. CSE (AI and ML) at MSRIT, Bengaluru. 1st place, Heapify x NitroStack MCP Hackathon. Top 100, promptwaves 2026.">
+  <img src="assets/hero.svg" width="100%" alt="Harsha B S. I build software. Then I try to break it. CSE (AI and ML) at MSRIT, Bengaluru. A terminal shows: 1st place, Heapify x NitroStack MCP Hackathon; Top 100, promptwaves 2026; stack Python, TypeScript, C++, Kotlin, CUDA; next: offensive security.">
 </p>
 
 <br>
 
-<h3 align="center">Selected work</h3>
+<h3 align="center"><code>~/work</code></h3>
 
 <p align="center"><a href="https://github.com/harsha31bs07-blip/dep-bouncer"><img src="assets/work-dep-bouncer.svg" width="100%" alt="Dep Bouncer: npm install, made safe for AI agents. 1st place, Heapify x NitroStack MCP Hackathon."></a></p>
 <p align="center"><a href="https://github.com/harsha31bs07-blip/samaya"><img src="assets/work-samaya.svg" width="100%" alt="samaya: an optimization solver (LP, MILP, QP), built from scratch. SIH 2026, team project, core developer."></a></p>
@@ -17,17 +17,28 @@
 
 <br>
 
-<h3 align="center">Security</h3>
+<h3 align="center"><code>~/security</code></h3>
 
 <p align="center">Google Cybersecurity Professional Certificate · TryHackMe offensive track · preparing for CompTIA Security+<br>
 <sub>Write-ups: <a href="https://github.com/harsha31bs07-blip/Cybersecurity-Journey/blob/main/ctf-writeups/blue.md">Blue</a> · <a href="https://github.com/harsha31bs07-blip/Cybersecurity-Journey/blob/main/ctf-writeups/Bounty-Hacker.md">Bounty Hacker</a> · <a href="https://github.com/harsha31bs07-blip/Cybersecurity-Journey/blob/main/ctf-writeups/Brute-It.md">Brute It</a> · <a href="https://github.com/harsha31bs07-blip/Cybersecurity-Journey/blob/main/ctf-writeups/Bolt.md">Bolt</a> · <a href="https://github.com/harsha31bs07-blip/Cybersecurity-Journey/blob/main/ctf-writeups/overpass.md">Overpass</a> · <a href="https://github.com/harsha31bs07-blip/Cybersecurity-Journey/blob/main/ctf-writeups/simple-ctf.md">Simple CTF</a> · <a href="https://github.com/harsha31bs07-blip/Cybersecurity-Journey/blob/main/ctf-writeups/Takeover.md">Takeover</a></sub></p>
 
 <br>
 
-<h3 align="center">Toolkit</h3>
+<h3 align="center"><code>~/stack</code></h3>
 
-<p align="center">Python · TypeScript · C++ · Kotlin · Next.js · CUDA · Linux<br>
-<sub>nmap · Burp Suite · Metasploit · Ghidra</sub></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=py,ts,cpp,kotlin,nextjs,nodejs,cuda,linux,bash,git,androidstudio&theme=dark&perline=11" alt="Python, TypeScript, C++, Kotlin, Next.js, Node.js, CUDA, Linux, Bash, Git, Android Studio"><br>
+<sub><code>nmap</code> · <code>burp suite</code> · <code>metasploit</code> · <code>ghidra</code></sub></p>
+
+<br>
+
+<h3 align="center"><code>~/activity</code></h3>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harsha31bs07-blip/harsha31bs07-blip/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/harsha31bs07-blip/harsha31bs07-blip/output/snake-light.svg" width="100%" alt="Snake eating my GitHub contribution graph">
+</picture>
+</p>
 
 <br>
 

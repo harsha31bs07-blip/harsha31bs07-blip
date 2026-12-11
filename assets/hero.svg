@@ -1,25 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="380" viewBox="0 0 860 380" role="img" aria-labelledby="t">
-  <title id="t">Harsha B S. I build software. Then I try to break it. CSE (AI and ML) at MSRIT, Bengaluru. 1st place, Heapify x NitroStack MCP Hackathon. Top 100, promptwaves 2026.</title>
+  <title id="t">Harsha B S. I build software. Then I try to break it. CSE (AI and ML) at MSRIT, Bengaluru. 1st place, Heapify x NitroStack MCP Hackathon. Top 100, promptwaves 2026. Stack: Python, TypeScript, C++, Kotlin, CUDA. Next: offensive security.</title>
   <defs>
-    <radialGradient id="g" cx="50%" cy="0%" r="75%">
+    <pattern id="d" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#f3ece2" fill-opacity=".07"/></pattern>
+    <radialGradient id="g" cx="15%" cy="0%" r="80%">
       <stop offset="0" stop-color="#f5a524" stop-opacity=".16"/>
       <stop offset="1" stop-color="#f5a524" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <style>
-    text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif; text-anchor: middle; }
+    text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif; white-space: pre; }
+    .m { font-family: 'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace; }
     .r { opacity: 0; animation: up .9s cubic-bezier(.2,.7,.2,1) forwards; }
-    @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
-    @media (prefers-reduced-motion: reduce) { .r { animation: none; opacity: 1; } }
+    .cur { animation: blink 1.06s steps(1) infinite; }
+    @keyframes up { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .r { animation: none; opacity: 1; } .cur { animation: none; } }
   </style>
   <rect x=".5" y=".5" width="859" height="379" rx="28" fill="#14110f" stroke="#2c2622"/>
+  <rect x=".5" y=".5" width="859" height="379" rx="28" fill="url(#d)"/>
   <rect x=".5" y=".5" width="859" height="379" rx="28" fill="url(#g)"/>
-  <text class="r" x="430" y="84" fill="#f5a524" style="font-size:14px;font-weight:600;letter-spacing:3px;animation-delay:.1s">BUILDER · BREAKER</text>
-  <text class="r" x="430" y="160" fill="#f3ece2" style="font-size:72px;font-weight:700;letter-spacing:-1.5px;animation-delay:.25s">Harsha B S</text>
-  <text class="r" x="430" y="214" fill="#b5aa9c" style="font-size:30px;font-weight:500;letter-spacing:-.3px;animation-delay:.45s">I build software. Then I try to <tspan fill="#f3ece2">break it.</tspan></text>
-  <text class="r" x="430" y="256" fill="#7d7369" style="font-size:18px;animation-delay:.6s">CSE (AI &amp; ML) at MSRIT, Bengaluru</text>
-  <g class="r" style="animation-delay:.8s">
-    <line x1="330" y1="292" x2="530" y2="292" stroke="#2c2622"/>
-    <text x="430" y="330" fill="#b5aa9c" style="font-size:16px;white-space:pre"><tspan fill="#f5a524" font-weight="600">1st place</tspan> Heapify × NitroStack MCP Hackathon   <tspan fill="#7d7369">·</tspan>   <tspan fill="#8fbf88" font-weight="600">Top 100</tspan> promptwaves 2026</text>
+
+  <text class="m r" x="48" y="86" fill="#f5a524" style="font-size:14px;animation-delay:.1s">// builder · breaker</text>
+  <text class="r" x="44" y="162" fill="#f3ece2" style="font-size:66px;font-weight:700;letter-spacing:-1.5px;animation-delay:.2s">Harsha B S</text>
+  <text class="r" x="48" y="214" fill="#b5aa9c" style="font-size:28px;font-weight:500;animation-delay:.35s">I build software.</text>
+  <text class="r" x="48" y="252" fill="#b5aa9c" style="font-size:28px;font-weight:500;animation-delay:.45s">Then I try to <tspan fill="#f3ece2">break it.</tspan></text>
+  <text class="m r" x="48" y="314" fill="#7d7369" style="font-size:13.5px;animation-delay:.6s">CSE (AI &amp; ML) @ MSRIT · Bengaluru</text>
+
+  <g class="r" style="animation-delay:.6s">
+    <rect x="474" y="48" width="350" height="284" rx="14" fill="#0f0d0b" stroke="#2c2622"/>
+    <circle cx="496" cy="70" r="5" fill="#e07a5f"/><circle cx="514" cy="70" r="5" fill="#f5a524"/><circle cx="532" cy="70" r="5" fill="#8fbf88"/>
+    <text class="m" x="810" y="74" fill="#7d7369" style="font-size:12px;text-anchor:end">~/harsha</text>
+    <line x1="474" y1="88" x2="824" y2="88" stroke="#2c2622"/>
+  </g>
+  <text class="m r" x="498" y="118" fill="#f3ece2" style="font-size:13.5px;animation-delay:0.9s"><tspan fill="#8fbf88">$</tspan> cat wins.log</text>
+  <text class="m r" x="498" y="144" fill="#f3ece2" style="font-size:13.5px;animation-delay:1.1s">  <tspan fill="#f5a524" font-weight="700">1st    </tspan> Heapify × NitroStack MCP</text>
+  <text class="m r" x="498" y="170" fill="#f3ece2" style="font-size:13.5px;animation-delay:1.2s">  <tspan fill="#8fbf88" font-weight="700">top 100</tspan> promptwaves 2026</text>
+  <text class="m r" x="498" y="196" fill="#f3ece2" style="font-size:13.5px;animation-delay:1.5s"><tspan fill="#8fbf88">$</tspan> echo $STACK</text>
+  <text class="m r" x="498" y="222" fill="#f3ece2" style="font-size:13.5px;animation-delay:1.7s">  <tspan fill="#b5aa9c">python · ts · c++ · kotlin · cuda</tspan></text>
+  <text class="m r" x="498" y="248" fill="#f3ece2" style="font-size:13.5px;animation-delay:2.0s"><tspan fill="#8fbf88">$</tspan> echo $NEXT</text>
+  <text class="m r" x="498" y="274" fill="#f3ece2" style="font-size:13.5px;animation-delay:2.2s">  <tspan fill="#b5aa9c">offensive security</tspan></text>
+  <g class="r" style="animation-delay:2.4s">
+    <text class="m" x="498" y="300" style="font-size:13.5px" fill="#8fbf88">$</text>
+    <rect class="cur" x="512" y="288" width="8" height="15" fill="#f5a524"/>
   </g>
 </svg>
