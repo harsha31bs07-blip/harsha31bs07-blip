@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="180" viewBox="0 0 860 180" role="img" aria-labelledby="t">
+  <title id="t">Salyut: Light one piece. Watch the whole board go up. A Daily Puzzle For Reddit</title>
+  <defs>
+    <radialGradient id="g" cx="88%" cy="50%" r="45%">
+      <stop offset="0" stop-color="#e07a5f" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#e07a5f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif; }
+    .r { opacity: 0; animation: up .9s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { .r { animation: none; opacity: 1; } }
+  </style>
+  <rect x=".5" y=".5" width="859" height="179" rx="24" fill="#14110f" stroke="#2c2622"/>
+  <rect x=".5" y=".5" width="859" height="179" rx="24" fill="url(#g)"/>
+  <text class="r" x="48" y="52" fill="#e07a5f" style="font-size:14px;font-weight:600;letter-spacing:2px;animation-delay:.05s">A DAILY PUZZLE FOR REDDIT</text>
+  <text class="r" x="46" y="104" fill="#f3ece2" style="font-size:44px;font-weight:700;letter-spacing:-1px;animation-delay:.15s">Salyut</text>
+  <text class="r" x="48" y="144" fill="#b5aa9c" style="font-size:24px;font-weight:500;animation-delay:.25s">Light one piece. Watch the whole board go up.</text>
+  <g transform="translate(686 34)"><g class="r" fill="none" stroke="#e07a5f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:.35s"><path d="M60 56 L108.0 56.0"/><path d="M60 56 L93.9 89.9"/><path d="M60 56 L60.0 104.0"/><path d="M60 56 L26.1 89.9"/><path d="M60 56 L12.0 56.0"/><path d="M60 56 L26.1 22.1"/><path d="M60 56 L60.0 8.0"/><path d="M60 56 L93.9 22.1"/><circle cx="60" cy="56" r="7" fill="#e07a5f" stroke="none"/></g></g>
+</svg>

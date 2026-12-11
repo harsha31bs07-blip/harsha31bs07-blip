@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="380" viewBox="0 0 860 380" role="img" aria-labelledby="t">
+  <title id="t">Harsha B S. I build software. Then I try to break it. CSE (AI and ML) at MSRIT, Bengaluru. 1st place, Heapify x NitroStack MCP Hackathon. Top 100, promptwaves 2026.</title>
+  <defs>
+    <radialGradient id="g" cx="50%" cy="0%" r="75%">
+      <stop offset="0" stop-color="#f5a524" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#f5a524" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif; text-anchor: middle; }
+    .r { opacity: 0; animation: up .9s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { .r { animation: none; opacity: 1; } }
+  </style>
+  <rect x=".5" y=".5" width="859" height="379" rx="28" fill="#14110f" stroke="#2c2622"/>
+  <rect x=".5" y=".5" width="859" height="379" rx="28" fill="url(#g)"/>
+  <text class="r" x="430" y="84" fill="#f5a524" style="font-size:14px;font-weight:600;letter-spacing:3px;animation-delay:.1s">BUILDER · BREAKER</text>
+  <text class="r" x="430" y="160" fill="#f3ece2" style="font-size:72px;font-weight:700;letter-spacing:-1.5px;animation-delay:.25s">Harsha B S</text>
+  <text class="r" x="430" y="214" fill="#b5aa9c" style="font-size:30px;font-weight:500;letter-spacing:-.3px;animation-delay:.45s">I build software. Then I try to <tspan fill="#f3ece2">break it.</tspan></text>
+  <text class="r" x="430" y="256" fill="#7d7369" style="font-size:18px;animation-delay:.6s">CSE (AI &amp; ML) at MSRIT, Bengaluru</text>
+  <g class="r" style="animation-delay:.8s">
+    <line x1="330" y1="292" x2="530" y2="292" stroke="#2c2622"/>
+    <text x="430" y="330" fill="#b5aa9c" style="font-size:16px;white-space:pre"><tspan fill="#f5a524" font-weight="600">1st place</tspan> Heapify × NitroStack MCP Hackathon   <tspan fill="#7d7369">·</tspan>   <tspan fill="#8fbf88" font-weight="600">Top 100</tspan> promptwaves 2026</text>
+  </g>
+</svg>

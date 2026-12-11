@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="180" viewBox="0 0 860 180" role="img" aria-labelledby="t">
+  <title id="t">FinZeta: An AI research desk that cites every claim. Top 100 · Promptwaves 2026</title>
+  <defs>
+    <radialGradient id="g" cx="88%" cy="50%" r="45%">
+      <stop offset="0" stop-color="#e07a5f" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#e07a5f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif; }
+    .r { opacity: 0; animation: up .9s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { .r { animation: none; opacity: 1; } }
+  </style>
+  <rect x=".5" y=".5" width="859" height="179" rx="24" fill="#14110f" stroke="#2c2622"/>
+  <rect x=".5" y=".5" width="859" height="179" rx="24" fill="url(#g)"/>
+  <text class="r" x="48" y="52" fill="#e07a5f" style="font-size:14px;font-weight:600;letter-spacing:2px;animation-delay:.05s">TOP 100 · PROMPTWAVES 2026</text>
+  <text class="r" x="46" y="104" fill="#f3ece2" style="font-size:44px;font-weight:700;letter-spacing:-1px;animation-delay:.15s">FinZeta</text>
+  <text class="r" x="48" y="144" fill="#b5aa9c" style="font-size:24px;font-weight:500;animation-delay:.25s">An AI research desk that cites every claim.</text>
+  <g transform="translate(686 34)"><g class="r" fill="none" stroke="#e07a5f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:.35s"><path d="M12 92 38 70l20 8 28-34 28-22" /><circle cx="114" cy="22" r="6" fill="#e07a5f" stroke="none"/><path d="M12 104h104" opacity=".35"/></g></g>
+</svg>

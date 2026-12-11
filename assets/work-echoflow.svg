@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="180" viewBox="0 0 860 180" role="img" aria-labelledby="t">
+  <title id="t">EchoFlow: Show your phone a task once. Then just ask. Samsung Prism Genai 2026 · Team Cryzen</title>
+  <defs>
+    <radialGradient id="g" cx="88%" cy="50%" r="45%">
+      <stop offset="0" stop-color="#f5a524" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#f5a524" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif; }
+    .r { opacity: 0; animation: up .9s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { .r { animation: none; opacity: 1; } }
+  </style>
+  <rect x=".5" y=".5" width="859" height="179" rx="24" fill="#14110f" stroke="#2c2622"/>
+  <rect x=".5" y=".5" width="859" height="179" rx="24" fill="url(#g)"/>
+  <text class="r" x="48" y="52" fill="#f5a524" style="font-size:14px;font-weight:600;letter-spacing:2px;animation-delay:.05s">SAMSUNG PRISM GENAI 2026 · TEAM CRYZEN</text>
+  <text class="r" x="46" y="104" fill="#f3ece2" style="font-size:44px;font-weight:700;letter-spacing:-1px;animation-delay:.15s">EchoFlow</text>
+  <text class="r" x="48" y="144" fill="#b5aa9c" style="font-size:24px;font-weight:500;animation-delay:.25s">Show your phone a task once. Then just ask.</text>
+  <g transform="translate(686 34)"><g class="r" fill="none" stroke="#f5a524" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:.35s"><path d="M14 50 V66"/><path d="M27 40 V76"/><path d="M40 28 V88"/><path d="M53 16 V100"/><path d="M66 32 V84"/><path d="M79 22 V94"/><path d="M92 42 V74"/><path d="M105 34 V82"/><path d="M118 48 V68"/></g></g>
+</svg>
