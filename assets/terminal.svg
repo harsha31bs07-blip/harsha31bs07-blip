@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="372" viewBox="0 0 860 372" role="img" aria-labelledby="t d">
   <title id="t">harsha@bengaluru: neofetch</title>
-  <desc id="d">Harsha B S. CSE (AI and ML) student in Bengaluru, India. Builds MCP servers, solvers, agents and games in Python, TypeScript, C++ and Kotlin. 1st place at the Heapify x NitroStack MCP Hackathon. Top 100 at promptwaves 2026, Round 1 rank 15 of 302. Focus: security, working toward penetration testing.</desc>
+  <desc id="d">Harsha B S. CSE (AI and ML) student at MSRIT (Ramaiah Institute of Technology), Bengaluru, India. Builds MCP servers, solvers, agents and games in Python, TypeScript, C++ and Kotlin. 1st place at the Heapify x NitroStack MCP Hackathon. Top 100 at promptwaves 2026, Round 1 rank 15 of 302. Focus: security, working toward penetration testing.</desc>
   <style>
     text { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace; font-size: 14px; fill: #e8dfd3; white-space: pre; }
     .dim { fill: #8a7f73; }
@@ -49,7 +49,7 @@
   <!-- info -->
   <text class="l amb b" x="290" y="102" style="animation-delay:1.5s">harsha<tspan class="dim">@</tspan>bengaluru</text>
   <text class="l dim" x="290" y="123" style="animation-delay:1.57s">────────────────</text>
-  <text class="l" x="290" y="144" style="animation-delay:1.64s"><tspan class="amb">role    </tspan>CSE (AI &amp; ML) student, 2nd year</text>
+  <text class="l" x="290" y="144" style="animation-delay:1.64s"><tspan class="amb">role    </tspan>CSE (AI &amp; ML) @ MSRIT, 2nd year</text>
   <text class="l" x="290" y="165" style="animation-delay:1.71s"><tspan class="amb">base    </tspan>Bengaluru, India</text>
   <text class="l" x="290" y="186" style="animation-delay:1.78s"><tspan class="amb">builds  </tspan>MCP servers · solvers · agents · games</text>
   <text class="l" x="290" y="207" style="animation-delay:1.85s"><tspan class="amb">langs   </tspan>Python · TypeScript · C++ · Kotlin</text>

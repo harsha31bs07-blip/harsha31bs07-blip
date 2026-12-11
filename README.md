@@ -5,9 +5,12 @@
 <p align="center">
   <a href="https://github.com/harsha31bs07-blip/dep-bouncer"><img src="https://img.shields.io/badge/1st_place-Heapify_%C3%97_NitroStack_MCP_Hackathon-f5a524?style=for-the-badge&labelColor=14110f" alt="1st place: Heapify x NitroStack MCP Hackathon"></a>
   <a href="https://github.com/harsha31bs07-blip/FinZeta"><img src="https://img.shields.io/badge/Top_100-promptwaves_2026-8fbf88?style=for-the-badge&labelColor=14110f" alt="Top 100: promptwaves 2026"></a>
+  <br>
+  <a href="mailto:harsha31bs07@gmail.com"><img src="https://img.shields.io/badge/email-harsha31bs07%40gmail.com-e07a5f?style=flat-square&labelColor=14110f" alt="Email harsha31bs07@gmail.com"></a>
+  <a href="https://youtu.be/w9Ax5KPUGD8"><img src="https://img.shields.io/badge/demo-Dep_Bouncer_video-c9a77a?style=flat-square&labelColor=14110f" alt="Dep Bouncer demo video"></a>
 </p>
 
-I'm a second-year CSE (AI & ML) student in Bengaluru. I build a lot at hackathons and try to ship each project properly, with tests, a live demo and an honest README. I'm working toward a career in penetration testing.
+I'm a second-year CSE (AI & ML) student at [MSRIT](https://www.msrit.edu) (Ramaiah Institute of Technology), Bengaluru. I build a lot at hackathons and try to ship each project properly, with tests, a live demo and an honest README. I'm working toward a career in penetration testing.
 
 ## `~/projects`
 
