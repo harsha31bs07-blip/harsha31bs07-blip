@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="Terminal running neofetch for harsha@bengaluru: CSE (AI and ML) student in Bengaluru. Builds MCP servers, solvers, agents and games in Python, TypeScript, C++ and Kotlin. 1st place at the Heapify x NitroStack MCP Hackathon; Top 100 at promptwaves 2026 (Round 1 rank 15 of 302). Focus: security, working toward penetration testing.">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/terminal-compact.svg">
+    <img src="assets/terminal.svg" width="100%" alt="Terminal running neofetch for harsha@bengaluru: CSE (AI and ML) student in Bengaluru. Builds MCP servers, solvers, agents and games in Python, TypeScript, C++ and Kotlin. 1st place at the Heapify x NitroStack MCP Hackathon; Top 100 at promptwaves 2026 (Round 1 rank 15 of 302). Focus: security, working toward penetration testing.">
+  </picture>
 </p>
 
 <p align="center">
@@ -30,7 +33,8 @@ Also: [One-Key Tickets](https://github.com/harsha31bs07-blip/one-key-tickets), a
 
 - Google Cybersecurity Professional Certificate (2026)
 - Working through TryHackMe's offensive security track and preparing for CompTIA Security+
-- CTF write-ups and notes in [Cybersecurity-Journey](https://github.com/harsha31bs07-blip/Cybersecurity-Journey)
+- TryHackMe write-ups: [Blue](https://github.com/harsha31bs07-blip/Cybersecurity-Journey/blob/main/ctf-writeups/blue.md) · [Bounty Hacker](https://github.com/harsha31bs07-blip/Cybersecurity-Journey/blob/main/ctf-writeups/Bounty-Hacker.md) · [Brute It](https://github.com/harsha31bs07-blip/Cybersecurity-Journey/blob/main/ctf-writeups/Brute-It.md) · [Bolt](https://github.com/harsha31bs07-blip/Cybersecurity-Journey/blob/main/ctf-writeups/Bolt.md) · [Overpass](https://github.com/harsha31bs07-blip/Cybersecurity-Journey/blob/main/ctf-writeups/overpass.md) · [Simple CTF](https://github.com/harsha31bs07-blip/Cybersecurity-Journey/blob/main/ctf-writeups/simple-ctf.md) · [Takeover](https://github.com/harsha31bs07-blip/Cybersecurity-Journey/blob/main/ctf-writeups/Takeover.md)
+- All write-ups and notes: [Cybersecurity-Journey](https://github.com/harsha31bs07-blip/Cybersecurity-Journey)
 
 ## `~/stack`
 

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="396" viewBox="0 0 480 396" role="img" aria-labelledby="t d">
+  <title id="t">harsha@bengaluru: neofetch</title>
+  <desc id="d">Harsha B S. CSE (AI and ML) student at MSRIT, Bengaluru, India. Builds MCP servers, solvers and agents in Python, TypeScript, C++ and Kotlin. 1st place at the Heapify x NitroStack MCP Hackathon. Top 100 at promptwaves 2026. Focus: security, working toward penetration testing.</desc>
+  <style>
+    text { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace; font-size: 16px; fill: #e8dfd3; white-space: pre; }
+    .dim { fill: #8a7f73; }
+    .amb { fill: #f5a524; }
+    .sage { fill: #8fbf88; }
+    .clay { fill: #e07a5f; }
+    .b { font-weight: 700; }
+    .cover { fill: #14110f; animation: type .8s steps(8) .5s forwards; }
+    .l { opacity: 0; animation: in .25s ease-out forwards; }
+    .cur { fill: #f5a524; opacity: 0; animation: in .01s 2.4s forwards, blink 1.06s steps(1) 2.4s infinite; }
+    @keyframes type { to { transform: translateX(84px); } }
+    @keyframes in { to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .cover { display: none; }
+      .l, .cur { animation: none; opacity: 1; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="478" height="394" rx="10" fill="#14110f" stroke="#3a322b"/>
+  <path d="M11 1h458a10 10 0 0 1 10 10v24H1V11A10 10 0 0 1 11 1z" fill="#1d1916"/>
+  <line x1="1" y1="35" x2="479" y2="35" stroke="#3a322b"/>
+  <circle cx="22" cy="18" r="6" fill="#e07a5f"/>
+  <circle cx="42" cy="18" r="6" fill="#f5a524"/>
+  <circle cx="62" cy="18" r="6" fill="#8fbf88"/>
+
+  <text x="24" y="70"><tspan class="sage b">harsha@bengaluru</tspan><tspan class="dim">:~$</tspan></text>
+  <text x="216" y="70">neofetch</text>
+  <rect class="cover" x="214" y="52" width="84" height="24"/>
+
+  <text class="l amb b" x="24" y="108" style="animation-delay:1.45s">harsha<tspan class="dim">@</tspan>bengaluru</text>
+  <text class="l dim" x="24" y="132" style="animation-delay:1.52s">────────────────</text>
+  <text class="l" x="24" y="156" style="animation-delay:1.59s"><tspan class="amb">role   </tspan>CSE (AI &amp; ML) @ MSRIT</text>
+  <text class="l" x="24" y="180" style="animation-delay:1.66s"><tspan class="amb">base   </tspan>Bengaluru, India</text>
+  <text class="l" x="24" y="204" style="animation-delay:1.73s"><tspan class="amb">builds </tspan>MCP servers · solvers · agents</text>
+  <text class="l" x="24" y="228" style="animation-delay:1.8s"><tspan class="amb">langs  </tspan>Python · TS · C++ · Kotlin</text>
+  <text class="l" x="24" y="252" style="animation-delay:1.87s"><tspan class="amb">wins   </tspan><tspan class="clay b">1st</tspan> · Heapify × NitroStack MCP</text>
+  <text class="l" x="24" y="276" style="animation-delay:1.94s"><tspan class="amb">       </tspan><tspan class="sage b">Top 100</tspan> · promptwaves 2026</text>
+  <text class="l" x="24" y="300" style="animation-delay:2.01s"><tspan class="amb">focus  </tspan>security → pentesting</text>
+
+  <g class="l" style="animation-delay:2.08s">
+    <rect x="24" y="316" width="26" height="14" fill="#14110f" stroke="#3a322b"/>
+    <rect x="50" y="316" width="26" height="14" fill="#e07a5f"/>
+    <rect x="76" y="316" width="26" height="14" fill="#8fbf88"/>
+    <rect x="102" y="316" width="26" height="14" fill="#f5a524"/>
+    <rect x="128" y="316" width="26" height="14" fill="#c9a77a"/>
+    <rect x="154" y="316" width="26" height="14" fill="#a3826a"/>
+    <rect x="180" y="316" width="26" height="14" fill="#6f8f6a"/>
+    <rect x="206" y="316" width="26" height="14" fill="#e8dfd3"/>
+  </g>
+
+  <g class="l" style="animation-delay:2.2s">
+    <text x="24" y="370"><tspan class="sage b">harsha@bengaluru</tspan><tspan class="dim">:~$</tspan></text>
+  </g>
+  <rect class="cur" x="216" y="355" width="10" height="19"/>
+</svg>
