@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="180" viewBox="0 0 860 180" role="img" aria-labelledby="t">
+  <title id="t">Salyut: Light one piece. Watch the whole board go up. Reddit, a daily puzzle. Built with typescript · devvit.</title>
+  <defs><pattern id="d" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#f3ece2" stroke-opacity=".035"/></pattern></defs>
+  <style>
+    text { font-family: 'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace; white-space: pre; }
+    .r { opacity: 0; animation: up .5s steps(4) forwards; }
+    .cur { animation: blink 1s steps(1) infinite; }
+    @keyframes up { to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .r { animation: none; opacity: 1; } .cur { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="858" height="178" rx="8" fill="#12100e" stroke="#3a322b" stroke-width="1.5"/>
+  <rect x="1" y="1" width="858" height="178" rx="8" fill="url(#d)"/>
+  <rect x="1" y="1" width="6" height="178" fill="#e07a5f"/>
+  <g class="r" style="animation-delay:0.05s"><rect x="48" y="33" width="59" height="23" rx="3" fill="#e07a5f"/><text x="56" y="50" fill="#12100e" style="font-size:12px;font-weight:800;letter-spacing:.3px">REDDIT</text></g>
+  <text class="r" x="117" y="50" fill="#7d7369" style="font-size:13px;animation-delay:.05s">a daily puzzle</text>
+  <text class="r" x="46" y="106" fill="#f3ece2" style="font-size:40px;font-weight:800;letter-spacing:-1.5px;animation-delay:.15s">Salyut</text>
+  <text class="r" x="48" y="144" fill="#b5aa9c" style="font-size:17px;animation-delay:.25s"><tspan fill="#e07a5f">&gt;</tspan> Light one piece. Watch the whole board go up.</text>
+  <g transform="translate(704 22) scale(.86)"><g class="r" fill="none" stroke="#e07a5f" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" style="animation-delay:.35s"><path d="M60 56 L108.0 56.0"/><path d="M60 56 L93.9 89.9"/><path d="M60 56 L60.0 104.0"/><path d="M60 56 L26.1 89.9"/><path d="M60 56 L12.0 56.0"/><path d="M60 56 L26.1 22.1"/><path d="M60 56 L60.0 8.0"/><path d="M60 56 L93.9 22.1"/><rect x="53" y="49" width="14" height="14" fill="#e07a5f" stroke="none"/></g></g>
+  <text class="r" x="812" y="158" fill="#7d7369" style="font-size:12px;text-anchor:end;animation-delay:.4s">[typescript · devvit]</text>
+</svg>

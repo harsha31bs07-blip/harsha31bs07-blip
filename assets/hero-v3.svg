@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="380" viewBox="0 0 860 380" role="img" aria-labelledby="t">
+  <title id="t">Harsha B S. Solo builder: 48-hour ideas, shipped properly. CSE (AI and ML) at MSRIT, Bengaluru. 1st place, Heapify x NitroStack MCP Hackathon. Top 100, promptwaves 2026. Shipped: Dep Bouncer, FinZeta, samaya, EchoFlow, Rebook, Salyut. Now learning offensive security.</title>
+  <defs><pattern id="d" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#f3ece2" stroke-opacity=".035"/></pattern></defs>
+  <style>
+    text { font-family: 'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace; white-space: pre; }
+    .r { opacity: 0; animation: up .5s steps(4) forwards; }
+    .cur { animation: blink 1s steps(1) infinite; }
+    @keyframes up { to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .r { animation: none; opacity: 1; } .cur { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="858" height="378" rx="8" fill="#12100e" stroke="#3a322b" stroke-width="1.5"/>
+  <rect x="1" y="1" width="858" height="378" rx="8" fill="url(#d)"/>
+  <rect x="1" y="1" width="6" height="378" fill="#f5a524"/>
+
+  <text class="r" x="48" y="66" fill="#7d7369" style="font-size:13px;animation-delay:.05s">~/harsha <tspan fill="#f5a524">⎇ main</tspan>  v2026.12</text>
+  <text class="r" x="46" y="140" fill="#f3ece2" style="font-size:54px;font-weight:800;letter-spacing:-2px;animation-delay:.15s">Harsha B S<tspan fill="#f5a524">_</tspan></text>
+  <text class="r" x="48" y="190" fill="#f3ece2" style="font-size:19px;font-weight:700;animation-delay:.3s">Solo builder.</text>
+  <text class="r" x="48" y="220" fill="#b5aa9c" style="font-size:19px;animation-delay:.4s">48-hour ideas, <tspan fill="#f5a524" font-weight="700">shipped properly.</tspan></text>
+  <text class="r" x="48" y="262" fill="#7d7369" style="font-size:13px;animation-delay:.55s">cse (ai &amp; ml) @ msrit · bengaluru, in</text>
+  <g class="r" style="animation-delay:0.7s"><rect x="48" y="295" width="81" height="23" rx="3" fill="#f5a524"/><text x="56" y="312" fill="#12100e" style="font-size:12px;font-weight:800;letter-spacing:.3px">1ST PLACE</text></g>
+  <text class="r" x="139" y="312" fill="#b5aa9c" style="font-size:13px;animation-delay:.7s">heapify × nitrostack mcp</text>
+  <g class="r" style="animation-delay:0.8s"><rect x="48" y="325" width="66" height="23" rx="3" fill="#8fbf88"/><text x="56" y="342" fill="#12100e" style="font-size:12px;font-weight:800;letter-spacing:.3px">TOP 100</text></g>
+  <text class="r" x="124" y="342" fill="#b5aa9c" style="font-size:13px;animation-delay:.8s">promptwaves 2026</text>
+
+  <g class="r" style="animation-delay:.5s">
+    <rect x="488" y="48" width="336" height="290" rx="6" fill="#0b0a09" stroke="#3a322b" stroke-width="1.5"/>
+    <rect x="488" y="48" width="336" height="30" rx="6" fill="#1a1613"/>
+    <rect x="488" y="70" width="336" height="8" fill="#1a1613"/>
+    <line x1="488" y1="78" x2="824" y2="78" stroke="#3a322b" stroke-width="1.5"/>
+    <text x="504" y="68" fill="#7d7369" style="font-size:12px">zsh — harsha@bengaluru</text>
+    <text x="810" y="68" fill="#7d7369" style="font-size:12px;text-anchor:end">×</text>
+  </g>
+  <text class="r" x="512" y="126" fill="#f3ece2" style="font-size:13px;animation-delay:0.9s"><tspan fill="#f5a524">$</tspan> ls ~/shipped</text>
+  <text class="r" x="512" y="152" fill="#f3ece2" style="font-size:13px;animation-delay:1.05s"><tspan fill="#b5aa9c">dep-bouncer/  finzeta/  samaya/</tspan></text>
+  <text class="r" x="512" y="178" fill="#f3ece2" style="font-size:13px;animation-delay:1.1s"><tspan fill="#b5aa9c">echoflow/     rebook/   salyut/</tspan></text>
+  <text class="r" x="512" y="204" fill="#f3ece2" style="font-size:13px;animation-delay:1.4s"><tspan fill="#f5a524">$</tspan> cat now.txt</text>
+  <text class="r" x="512" y="230" fill="#f3ece2" style="font-size:13px;animation-delay:1.55s"><tspan fill="#b5aa9c">learning offensive security</tspan></text>
+  <text class="r" x="512" y="256" fill="#f3ece2" style="font-size:13px;animation-delay:1.85s"><tspan fill="#f5a524">$</tspan> git status</text>
+  <text class="r" x="512" y="282" fill="#f3ece2" style="font-size:13px;animation-delay:2.0s"><tspan fill="#8fbf88">on branch main · always shipping</tspan></text>
+  <g class="r" style="animation-delay:2.2s">
+    <text x="512" y="308" style="font-size:13px" fill="#f5a524">$</text>
+    <rect class="cur" x="526" y="297" width="8" height="14" fill="#f5a524"/>
+  </g>
+</svg>
