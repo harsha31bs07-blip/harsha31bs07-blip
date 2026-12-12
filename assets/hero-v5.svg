@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="380" viewBox="0 0 860 380" role="img" aria-labelledby="t">
-  <title id="t">Harsha B S. CSE (AI and ML) at MSRIT, Bengaluru. 1st place, Heapify x NitroStack MCP Hackathon. Top 100, promptwaves 2026. Shipped: Dep Bouncer, FinZeta, samaya, EchoFlow, Rebook, Salyut. Now learning offensive security.</title>
+  <title id="t">Harsha B S. CSE (AI and ML) at MSRIT, Bengaluru. 1st place, Heapify x NitroStack MCP Hackathon. 6th place, promptwaves 2026 (Top 10). Shipped: Dep Bouncer, FinZeta, samaya, EchoFlow, Rebook, Salyut. Now learning offensive security.</title>
   <defs><pattern id="d" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#f3ece2" stroke-opacity=".035"/></pattern></defs>
   <style>
     text { font-family: 'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace; white-space: pre; }
@@ -20,8 +20,8 @@
   <text class="r" x="48" y="262" fill="#7d7369" style="font-size:13px;animation-delay:.55s">bengaluru, in · focus: security</text>
   <g class="r" style="animation-delay:0.7s"><rect x="48" y="295" width="81" height="23" rx="3" fill="#f5a524"/><text x="56" y="312" fill="#12100e" style="font-size:12px;font-weight:800;letter-spacing:.3px">1ST PLACE</text></g>
   <text class="r" x="139" y="312" fill="#b5aa9c" style="font-size:13px;animation-delay:.7s">heapify × nitrostack mcp</text>
-  <g class="r" style="animation-delay:0.8s"><rect x="48" y="325" width="66" height="23" rx="3" fill="#8fbf88"/><text x="56" y="342" fill="#12100e" style="font-size:12px;font-weight:800;letter-spacing:.3px">TOP 100</text></g>
-  <text class="r" x="124" y="342" fill="#b5aa9c" style="font-size:13px;animation-delay:.8s">promptwaves 2026</text>
+  <g class="r" style="animation-delay:0.8s"><rect x="48" y="325" width="81" height="23" rx="3" fill="#8fbf88"/><text x="56" y="342" fill="#12100e" style="font-size:12px;font-weight:800;letter-spacing:.3px">6TH PLACE</text></g>
+  <text class="r" x="139" y="342" fill="#b5aa9c" style="font-size:13px;animation-delay:.8s">promptwaves 2026 · top 10</text>
 
   <g class="r" style="animation-delay:.5s">
     <rect x="488" y="48" width="336" height="290" rx="6" fill="#0b0a09" stroke="#3a322b" stroke-width="1.5"/>

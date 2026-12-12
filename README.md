@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-v4.svg" width="100%" alt="Harsha B S. CSE (AI and ML) at MSRIT, Bengaluru. Dev tools, solvers and AI agents; focus: security. 1st place, Heapify x NitroStack MCP Hackathon. Top 100, promptwaves 2026. Shipped: Dep Bouncer, FinZeta, samaya, EchoFlow, Rebook, Salyut.">
+  <img src="assets/hero-v5.svg" width="100%" alt="Harsha B S. CSE (AI and ML) at MSRIT, Bengaluru. Dev tools, solvers and AI agents; focus: security. 1st place, Heapify x NitroStack MCP Hackathon. 6th place, promptwaves 2026 (Top 10). Shipped: Dep Bouncer, FinZeta, samaya, EchoFlow, Rebook, Salyut.">
 </p>
 
 <br>
@@ -8,7 +8,7 @@
 
 <p align="center"><a href="https://github.com/harsha31bs07-blip/dep-bouncer"><img src="assets/work-dep-bouncer-v3.svg" width="100%" alt="Dep Bouncer: npm install, made safe for AI agents. 1st place, Heapify x NitroStack MCP Hackathon."></a></p>
 <p align="center"><a href="https://github.com/harsha31bs07-blip/samaya"><img src="assets/work-samaya-v3.svg" width="100%" alt="samaya: an optimization solver (LP, MILP, QP), built from scratch. SIH 2026, team project, core developer."></a></p>
-<p align="center"><a href="https://github.com/harsha31bs07-blip/FinZeta"><img src="assets/work-finzeta-v3.svg" width="100%" alt="FinZeta: an AI research desk that cites every claim. Top 100, promptwaves 2026."></a></p>
+<p align="center"><a href="https://github.com/harsha31bs07-blip/FinZeta"><img src="assets/work-finzeta-v4.svg" width="100%" alt="FinZeta: an AI research desk that cites every claim. 6th place, promptwaves 2026 (Top 10)."></a></p>
 <p align="center"><a href="https://github.com/harsha31bs07-blip/echoflow-android"><img src="assets/work-echoflow-v3.svg" width="100%" alt="EchoFlow: show your phone a task once, then just ask. Samsung PRISM GenAI Hackathon 2026, team Cryzen."></a></p>
 <p align="center"><a href="https://github.com/harsha31bs07-blip/rebook"><img src="assets/work-rebook-v3.svg" width="100%" alt="Rebook: one approval rebooks the whole week. PayPal sandbox, Next.js."></a></p>
 <p align="center"><a href="https://github.com/harsha31bs07-blip/salyut"><img src="assets/work-salyut-v3.svg" width="100%" alt="Salyut: light one piece, watch the whole board go up. A daily puzzle for Reddit."></a></p>
